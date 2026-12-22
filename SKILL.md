@@ -11,7 +11,7 @@ O motor desenha cada quadro num navegador invisível e o ffmpeg junta com o som.
 ## Primeira vez (só uma vez por computador)
 É a primeira vez se não existir `scripts/node_modules` ou `motor/fontes`. Diga "vou preparar o computador, é só nesta primeira vez" e já faça a primeira pergunta enquanto instala.
 1. `bash scripts/instalar.sh`: confere Node 18+, Python 3.9+, ffmpeg e um navegador Chromium (Chrome, Edge, Brave), e baixa o que falta. No Windows, rode pelo Git Bash.
-2. `python3 scripts/instalar_sfx.py`: **instala os SFX** (só os 15 sons que o vídeo usa). É também o que você roda quando a pessoa disser "instalar os SFX". O repositório é privado: se der erro de acesso, repasse a mensagem do script. Não trave por causa disso, o vídeo sai sem os efeitos e a pessoa instala depois.
+2. `python3 scripts/instalar_sfx.py`: **instala os SFX** (só os 15 sons que o vídeo usa). É também o que você roda quando a pessoa disser "instalar os SFX". Não precisa de conta no GitHub. Se a internet falhar, não trave por causa disso: o vídeo sai sem os efeitos e a pessoa instala depois.
 
 ## A conversa: uma pergunta por vez
 A pessoa quase nunca é técnica, e uma lista grande de perguntas faz ela desistir. Pergunte uma coisa, espere a resposta e siga. Pule o que ela já respondeu no pedido. Fale no idioma dela, sem termo técnico, e sempre dê uma sugestão pra quem não sabe escolher.

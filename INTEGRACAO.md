@@ -25,7 +25,7 @@ Peça "instalar os SFX" ou rode, dentro da pasta da skill:
 python3 scripts/instalar_sfx.py
 ```
 
-Os sons ficam num repositório privado do GitHub. Mande o seu usuário do GitHub pra quem te vendeu, aceite o convite que chega por e-mail e entre na conta neste computador com `gh auth login`.
+Baixa os 15 sons do GitHub. Não precisa de conta nem de login.
 
 ## Voz
 - **ElevenLabs (recomendado).** Crie a conta em elevenlabs.io e, em Developers > API Keys, uma chave com permissão de Text to Speech. Guarde no computador, nunca no chat:
