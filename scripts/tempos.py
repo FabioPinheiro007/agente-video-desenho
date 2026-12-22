@@ -22,7 +22,29 @@ def fala_inicio_fim(f):
         fim = ss[-1]
     return ini, fim or d
 
+def tem_faster():
+    import importlib.util
+    return importlib.util.find_spec('faster_whisper') is not None
+
+def pode_baixar():
+    """Na primeira vez o Whisper baixa um arquivo de uns 500 MB. Avisa, e nao baixa se for lotar o disco."""
+    m = os.environ.get('WHISPER_MODELO', 'small')
+    casa = os.path.expanduser('~')
+    cache = os.environ.get('XDG_CACHE_HOME', os.path.join(casa, '.cache'))
+    f = os.path.join(cache, 'whisper', m + '.pt')
+    minimo = {'tiny': 60, 'base': 130, 'small': 450, 'medium': 1400}.get(m, 1000)
+    if os.path.exists(f) and os.path.getsize(f) > minimo * 1e6:
+        return True
+    livre = shutil.disk_usage(casa).free / 1e9
+    if livre < minimo / 1000 + 1.5:
+        print(f'AVISO: so {livre:.1f} GB livres no disco. Nao baixei o medidor de palavras (Whisper). Libere uns 2 GB e rode de novo pra legenda sair no tempo exato.', flush=True)
+        return False
+    print('Primeira vez: baixando o medidor de palavras (uns 500 MB). Leva alguns minutos, e so uma vez.', flush=True)
+    return True
+
 def por_whisper(voz, idioma):
+    if (shutil.which('whisper') or tem_faster()) and not pode_baixar():
+        return None
     if shutil.which('whisper'):
         t = tempfile.mkdtemp()
         subprocess.run(['whisper', voz, '--model', os.environ.get('WHISPER_MODELO', 'small'), '--language', idioma, '--word_timestamps', 'True', '--output_format', 'json', '--output_dir', t], capture_output=True)
