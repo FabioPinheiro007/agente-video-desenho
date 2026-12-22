@@ -1,0 +1,40 @@
+{
+  "nome": "exemplo",
+  "voz": "voz.mp3",
+  "elevenlabs": { "voz_id": "COLE_AQUI_O_VOICE_ID", "modelo": "eleven_multilingual_v2", "estabilidade": 0.45, "similaridade": 0.8, "estilo": 0.3, "velocidade": 1.0 },
+  "roteiro": "roteiro.txt",
+  "idioma": "pt",
+  "cor": "#fa4c20",
+  "cenario": { "estilo": "3d", "cores": { "cabelo": "#6b3a26", "pele": "#f0b48c", "blusa": "#d9a9b8", "manta": "#c4ad88", "abajur": "#d98a1e" } },
+  "camera": [[0, "quarto"], ["abre", "mesa"], ["três-0.5", "quarto"], ["depois", "mesa"], ["acorda", "quarto"], ["quer", "mesa"]],
+  "noite": [[0, "abre"], ["três", "depois"]],
+  "manha": ["acorda", "fim"],
+  "escurece": "clica",
+  "tela": {
+    "titulo": "assistente",
+    "etapas": [
+      { "letra": "A", "nome": "Abrir", "ini": "abre", "fim": "corta" },
+      { "letra": "C", "nome": "Cortes", "ini": "corta", "fim": "organiza" },
+      { "letra": "O", "nome": "Organizar", "ini": "organiza", "fim": "três" },
+      { "letra": "R", "nome": "Revisão", "ini": "revisão", "fim": "acorda" }
+    ],
+    "status": [[0, "PRONTO"], ["abre", "TRABALHANDO"], ["acorda", "ESPERANDO SEU OK"], ["aprovar", "APROVADO"]]
+  },
+  "cenas": [
+    { "tipo": "agente", "letra": "A", "titulo": "Seu assistente", "sub": "TRABALHANDO DE NOITE", "ini": "deixa", "fim": "abre" },
+    { "tipo": "rotulo", "texto": "ENQUANTO VOCÊ DORME", "ini": "assistente", "fim": "abre" },
+    { "tipo": "lista", "titulo": "ARQUIVO BRUTO", "status": "EM ANDAMENTO", "itens": ["Abrir o bruto", "Cortar as pausas", "Organizar tudo"], "ini": "abre", "fim": "às", "marcas": ["abre+0.4", "corta", "organiza"] },
+    { "tipo": "relogio", "hora": "03:00", "ini": "às", "fim": "depois" },
+    { "tipo": "lua", "ini": "às", "fim": "depois" },
+    { "tipo": "rotulo", "texto": "03:00 · PRONTO", "ini": "pronta", "fim": "depois" },
+    { "tipo": "agente", "letra": "R", "titulo": "Revisão", "sub": "ITEM POR ITEM", "chip": "✓ CONFERIDO", "ini": "depois", "fim": "quando" },
+    { "tipo": "sol", "ini": "acorda", "fim": "olhar" },
+    { "tipo": "rotulo", "texto": "DE MANHÃ", "ini": "acorda", "fim": "olhar" },
+    { "tipo": "aprovar", "titulo": "ENTREGA DA NOITE", "ini": "olhar", "fim": "quer", "clique": "aprovar" },
+    { "tipo": "chat", "titulo": "CHAT", "selo": "SEM TERMO TÉCNICO", "pergunta": "Ficou pronto! Quer mudar alguma coisa?", "resposta": "deixa mais curto", "retorno": "Refeito. Versão 2 pronta.", "ini": "quer", "fim": "clica" },
+    { "tipo": "rotulo", "texto": "ELE REFAZ", "ini": "refaz", "fim": "clica" },
+    { "tipo": "cta", "texto": "Clique aqui embaixo", "ini": "clica" }
+  ],
+  "sons": "sons",
+  "musica": { "arquivo": "", "db": -20, "comeca": 0 }
+}

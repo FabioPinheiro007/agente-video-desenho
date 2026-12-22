@@ -1,0 +1,23 @@
+/* fontes livres (licenca OFL), baixadas por scripts/instalar.sh; sem elas cai pra fonte do sistema */
+@font-face{font-family:Bri;src:url(fontes/Bricolage.ttf);font-weight:200 800;font-stretch:75% 100%}
+@font-face{font-family:Arc;src:url(fontes/Archivo.ttf);font-weight:100 900;font-stretch:62% 125%}
+@font-face{font-family:Jet;src:url(fontes/JetBrains.ttf);font-weight:100 800}
+@font-face{font-family:Int;src:url(fontes/Inter.ttf);font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#070807;font-family:Int,"Helvetica Neue",Arial,"Segoe UI",sans-serif}
+:root{--v:#fa4c20;--vr:250,76,32;--t:#f4efe9}
+#p{position:absolute;inset:0;overflow:hidden;perspective:1800px}
+.a{position:absolute}.w{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+.card{position:absolute;background:linear-gradient(180deg,#121615,#0c100f);border:3px solid var(--v);border-radius:26px;box-shadow:0 0 34px rgba(var(--vr),.33),0 24px 60px #000a}
+.top{height:88px;border-bottom:2px solid #ffffff1c;display:flex;align-items:center;justify-content:space-between;padding:0 28px;font:800 33px Arc;font-stretch:104%;color:var(--t)}
+.top i,.mono i{display:inline-block;width:19px;height:19px;border-radius:50%;background:var(--v);margin-right:15px;box-shadow:0 0 14px rgba(var(--vr),.66);vertical-align:1px}
+.mono{font:700 28px Jet;color:var(--v);letter-spacing:.5px}
+.rot{position:absolute;left:540px;top:1598px;background:var(--v);color:#150d0a;font:800 49px Arc;font-stretch:106%;padding:21px 38px 23px;border-radius:24px;white-space:nowrap;box-shadow:0 0 44px rgba(var(--vr),.46)}
+.ag{width:820px;height:172px;display:flex;align-items:center;gap:26px;padding:0 28px}.ag b{width:112px;height:112px;border-radius:50%;background:var(--v);display:grid;place-items:center;font:800 56px Arc;color:#140c09;flex:none}
+.ag h3{font:800 60px Bri;color:var(--t);letter-spacing:-1.5px;line-height:1}.ag p{font:700 28px Jet;color:#b9b4ad;margin-top:10px}
+.ch{right:24px;top:52px;border:3px solid var(--v);border-radius:16px;background:#14100e;font:800 29px Arc;color:#f4efe9;padding:12px 16px}
+#leg{left:120px;top:262px;width:840px;text-align:center;font:400 59px/77px Int;letter-spacing:-1.6px;color:#8f8b88}
+#leg span{position:relative;display:inline-block;margin:0 8.5px;white-space:nowrap}#leg .f{font-weight:800;color:#f6f1ea}
+#leg .s{position:absolute;inset:4px -10px 3px;border:3px solid var(--v);background:rgba(var(--vr),.12)}#leg .s u{position:absolute;width:13px;height:13px;background:#fff;border:3px solid var(--v)}
+.z{font:800 60px Arc;color:#a9a4b4}
+.tile{position:absolute;width:284px;height:118px;border-radius:22px;display:flex;align-items:center;gap:15px;padding:0 16px;font:800 33px/35px Bri;color:var(--t);letter-spacing:-.6px}.tile b{width:62px;height:62px;border-radius:50%;background:var(--v);display:grid;place-items:center;font:800 33px Arc;color:#140c09;flex:none}
+.logo{border-color:#b0702f;background:#100f0b;overflow:hidden}.brilho{position:absolute;top:-60px;bottom:-60px;width:110px;background:linear-gradient(90deg,#fff0,#ffd9b04a,#fff0);transform:skewX(-20deg)}

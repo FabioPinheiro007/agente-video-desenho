@@ -1,0 +1,5 @@
+<!doctype html><meta charset=utf8><link rel=stylesheet href=base.css><div id=p></div>
+<svg width=0 height=0 style="position:absolute"><filter id=mh x="-20%" width="140%"><feGaussianBlur id=mhb stdDeviation="0 0"/></filter></svg>
+<script src=cena3d.js></script><script src=motor.js></script><script>
+fetch('/p/projeto_pronto.json').then(r=>r.json()).then(montar).then(n=>{window.pronto=n}).catch(e=>{window.erro=String(e.stack||e)});
+</script>

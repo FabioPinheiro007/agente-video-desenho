@@ -1,0 +1,7 @@
+node_modules/
+motor/fontes/
+_cenario/
+saida/
+__pycache__/
+.DS_Store
+voz.mp3
